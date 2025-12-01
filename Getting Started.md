@@ -1,7 +1,7 @@
 
-![Mainstage](https://github.com/ColtMcG1/Mainstage/raw/nightly/media/mainstage_logo_text.svg)
-
 # Getting Started
+
+![Mainstage](https://github.com/ColtMcG1/Mainstage/raw/nightly/media/mainstage_logo_text.svg)
 
 Welcome to Mainstage. This guide helps you set up Mainstage locally, run a quick example, and find common resources.
 
@@ -14,8 +14,8 @@ Welcome to Mainstage. This guide helps you set up Mainstage locally, run a quick
 
 ## Prerequisites
 
-- Install Git: https://git-scm.com/
-- Make sure you have the runtime(s) required by Mainstage (check the repository README for exact versions).
+- Install Git: [https://git-scm.com/](https://git-scm.com/)
+- Make sure you have the runtime(s) required by Mainstage (check the repository `README.md` for exact versions).
 - Optional: An editor such as VS Code.
 
 ## Clone the wiki or repository
@@ -86,6 +86,10 @@ cd Mainstage.wiki
 
 - Open an [issue](https://github.com/ColtMcG1/Mainstage/issues) in the main repository for bugs or feature requests.
 - For documentation issues in the wiki, open an issue in `Mainstage.wiki` or file a PR that fixes the problem.
+
+## Next
+
+[[ Semantics & Concepts -> ]](Semantics.md)
 
 ---
 
