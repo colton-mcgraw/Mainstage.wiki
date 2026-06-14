@@ -1,21 +1,16 @@
-
 ---
 
 <p align="center">
-	<a href="https://github.com/ColtMcG1/Mainstage">
-		<img src="https://github.com/ColtMcG1/Mainstage/raw/nightly/media/mainstage_logo_text.svg" alt="Mainstage" height="48">
+	<a href="https://github.com/ColtMcG1/mainstage">
+		<img src="https://github.com/ColtMcG1/mainstage/raw/main/media/mainstage_logo_text.svg" alt="Mainstage" height="40">
 	</a>
 </p>
 
-**Mainstage** — Documentation and resources for the Mainstage project.
+**Mainstage** — a declarative build and automation language.
 
-- **Repository:** [github.com/ColtMcG1/Mainstage](https://github.com/ColtMcG1/Mainstage)
-- **Report issues:** [Open an issue](https://github.com/ColtMcG1/Mainstage/issues)
-- **License:** See the repository's `LICENSE` file in the main repository.
+- **Repository:** [github.com/ColtMcG1/mainstage](https://github.com/ColtMcG1/mainstage)
+- **Documentation site:** [coltmcg1.github.io/mainstage](https://coltmcg1.github.io/mainstage/)
+- **Report issues:** [Open an issue](https://github.com/ColtMcG1/mainstage/issues)
+- **License:** [Mainstage Source-Available License](https://github.com/ColtMcG1/mainstage/blob/main/LICENSE.md)
 
-Contributions are welcome — edit the wiki or open a pull request to improve this documentation.
-
----
-
-Last updated: 2025-11-30
-Contributions are welcome — edit the wiki or open a pull request to improve this documentation.
+Contributions are welcome — edit a wiki page or open a pull request to improve the docs.
