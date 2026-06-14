@@ -6,7 +6,7 @@ executable that speaks a small newline-delimited JSON protocol over stdio, so yo
 write one in any language that can read stdin, write stdout, and handle JSON.
 
 The full authoring guide is
-[`docs/PLUGINS.md`](https://github.com/ColtMcG1/mainstage/blob/main/docs/PLUGINS.md);
+[`docs/PLUGINS.md`](https://github.com/colton-mcgraw/mainstage/blob/main/docs/PLUGINS.md);
 this page summarizes it.
 
 ---
@@ -118,14 +118,14 @@ A good published plugin ships a README documenting each method, the registration
 snippet above, a `plugin check` step in CI, a license, and a version tag.
 
 To make a plugin discoverable, add it to the community index — see
-[`docs/PLUGIN_INDEX.md`](https://github.com/ColtMcG1/mainstage/blob/main/docs/PLUGIN_INDEX.md).
+[`docs/PLUGIN_INDEX.md`](https://github.com/colton-mcgraw/mainstage/blob/main/docs/PLUGIN_INDEX.md).
 
 ---
 
 ## Reference examples
 
 Runnable, validated reference plugins live under
-[`examples/plugins/`](https://github.com/ColtMcG1/mainstage/tree/main/examples/plugins):
+[`examples/plugins/`](https://github.com/colton-mcgraw/mainstage/tree/main/examples/plugins):
 
 - **`greet`** — the minimal one-method plugin.
 - **`wordcount`** — multiple methods, the `int` return type, file I/O, and structured

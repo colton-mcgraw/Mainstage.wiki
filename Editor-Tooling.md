@@ -8,7 +8,7 @@ behavior never diverges from the command line:
 - a **formatter** (`mainstage format`) for canonical, comment-preserving style.
 
 The full reference is
-[`docs/TOOLING.md`](https://github.com/ColtMcG1/mainstage/blob/main/docs/TOOLING.md).
+[`docs/TOOLING.md`](https://github.com/colton-mcgraw/mainstage/blob/main/docs/TOOLING.md).
 
 ---
 
@@ -49,9 +49,9 @@ The standalone `mainstage-lsp` binary is equivalent.
 ### VS Code
 
 Install the **Mainstage** extension from the
-[Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ColtMcG1.mainstage)
-or [Open VSX](https://open-vsx.org/extension/ColtMcG1/mainstage) (or run
-`code --install-extension ColtMcG1.mainstage`). It needs no configuration once a
+[Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=colton-mcgraw.mainstage)
+or [Open VSX](https://open-vsx.org/extension/colton-mcgraw/mainstage) (or run
+`code --install-extension colton-mcgraw.mainstage`). It needs no configuration once a
 `mainstage` or `mainstage-lsp` binary is installed — it auto-discovers the server on
 your `PATH` and in common install locations. Override discovery with the
 `mainstage.server.path` setting.

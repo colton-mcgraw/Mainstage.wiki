@@ -2,7 +2,7 @@
 
 This page is the conceptual reference for the Mainstage language. For the exhaustive
 syntax reference (including the formal EBNF grammar), see
-[`docs/GRAMMAR.md`](https://github.com/ColtMcG1/mainstage/blob/main/docs/GRAMMAR.md)
+[`docs/GRAMMAR.md`](https://github.com/colton-mcgraw/mainstage/blob/main/docs/GRAMMAR.md)
 in the repository.
 
 Mainstage scripts use the `.ms` extension. A script is a sequence of top-level items

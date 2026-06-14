@@ -1,4 +1,4 @@
-![Mainstage](https://github.com/ColtMcG1/mainstage/raw/main/media/mainstage_logo_text.svg)
+![Mainstage](https://github.com/colton-mcgraw/mainstage/raw/main/media/mainstage_logo_text.svg)
 
 ***
 
@@ -58,10 +58,10 @@ mainstage list          # list pipelines and their stages
 
 Mainstage is in **Beta** — the language, runtime, editor tooling, and cross-platform
 distribution are all in place. The authoritative references live in the main
-repository under [`docs/`](https://github.com/ColtMcG1/mainstage/tree/main/docs);
+repository under [`docs/`](https://github.com/colton-mcgraw/mainstage/tree/main/docs);
 this wiki is a navigable companion to them.
 
 If you see anything missing or incorrect, please
-[open an issue](https://github.com/ColtMcG1/mainstage/issues).
+[open an issue](https://github.com/colton-mcgraw/mainstage/issues).
 
 Thank you for trying Mainstage!

@@ -17,7 +17,7 @@ Pick whichever fits your platform — the full set of channels is on the
 
 ```sh
 # Linux / macOS — downloads the right binary and verifies its checksum
-curl -fsSL https://raw.githubusercontent.com/ColtMcG1/mainstage/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/colton-mcgraw/mainstage/main/install.sh | sh
 
 # Cargo (any platform with Rust stable, edition 2024)
 cargo install mainstage
@@ -73,7 +73,7 @@ mainstage          # run the default pipeline
 cat dist/hello.txt # -> Hello from hello v1.0.0!
 ```
 
-This is the [`examples/hello`](https://github.com/ColtMcG1/mainstage/tree/main/examples/hello)
+This is the [`examples/hello`](https://github.com/colton-mcgraw/mainstage/tree/main/examples/hello)
 project — copy it and tinker.
 
 ---
@@ -220,7 +220,7 @@ failed stage set `allow_failure: true`, which treats it as succeeded. A pipeline
 
 ## 7. Explore the gallery
 
-The [`examples/`](https://github.com/ColtMcG1/mainstage/tree/main/examples) directory
+The [`examples/`](https://github.com/colton-mcgraw/mainstage/tree/main/examples) directory
 has runnable projects beyond `main.ms`:
 
 - **`hello/`** — the script from this guide.

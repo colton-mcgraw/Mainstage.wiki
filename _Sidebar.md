@@ -17,6 +17,6 @@
 
 ---
 
-- [Repository](https://github.com/ColtMcG1/mainstage)
-- [Docs site](https://coltmcg1.github.io/mainstage/)
-- [Issues](https://github.com/ColtMcG1/mainstage/issues)
+- [Repository](https://github.com/colton-mcgraw/mainstage)
+- [Docs site](https://colton-mcgraw.github.io/mainstage/)
+- [Issues](https://github.com/colton-mcgraw/mainstage/issues)

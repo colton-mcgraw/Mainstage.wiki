@@ -17,7 +17,7 @@ let sha     = git.sha(short: true);
 
 Arguments may be positional or named (`name: value`); named arguments come after the
 positional ones. For the full reference see
-[`docs/MODULES.md`](https://github.com/ColtMcG1/mainstage/blob/main/docs/MODULES.md),
+[`docs/MODULES.md`](https://github.com/colton-mcgraw/mainstage/blob/main/docs/MODULES.md),
 or run `mainstage modules` to list everything available to a script.
 
 ### Signature notation

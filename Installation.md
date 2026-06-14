@@ -16,7 +16,7 @@ mainstage --help
 Downloads the right binary for your platform and verifies its checksum:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ColtMcG1/mainstage/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/colton-mcgraw/mainstage/main/install.sh | sh
 ```
 
 Set `MAINSTAGE_VERSION` to pin a release, or `MAINSTAGE_BIN_DIR` to change the install
@@ -33,14 +33,14 @@ cargo install mainstage
 ## Homebrew (macOS / Linux)
 
 ```sh
-brew install ColtMcG1/tap/mainstage
+brew install colton-mcgraw/tap/mainstage
 ```
 
 ## Windows (Scoop or winget)
 
 ```sh
 scoop install mainstage
-winget install ColtMcG1.Mainstage
+winget install colton-mcgraw.Mainstage
 ```
 
 ## Docker
@@ -48,7 +48,7 @@ winget install ColtMcG1.Mainstage
 The image's entry point is the CLI; mount your project at `/work`:
 
 ```sh
-docker run --rm -v "$PWD:/work" ghcr.io/coltmcg1/mainstage run release
+docker run --rm -v "$PWD:/work" ghcr.io/colton-mcgraw/mainstage run release
 ```
 
 ---
@@ -58,7 +58,7 @@ docker run --rm -v "$PWD:/work" ghcr.io/coltmcg1/mainstage run release
 Requires Rust stable (edition 2024):
 
 ```sh
-git clone https://github.com/ColtMcG1/mainstage.git
+git clone https://github.com/colton-mcgraw/mainstage.git
 cd mainstage
 cargo build --release
 ```
